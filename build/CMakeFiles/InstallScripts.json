@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/dev/CalcSampleTDD_13/build/cmake_install.cmake",
+		"E:/dev/CalcSampleTDD_13/build/external/googletest/cmake_install.cmake",
+		"E:/dev/CalcSampleTDD_13/build/external/googletest/googlemock/cmake_install.cmake",
+		"E:/dev/CalcSampleTDD_13/build/external/googletest/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,5 @@
+if(EXISTS "E:/dev/CalcSampleTDD_13/build/calc_sample_test[1]_tests.cmake")
+  include("E:/dev/CalcSampleTDD_13/build/calc_sample_test[1]_tests.cmake")
+else()
+  add_test(calc_sample_test_NOT_BUILT calc_sample_test_NOT_BUILT)
+endif()
